@@ -44,4 +44,32 @@
     <loc>https://digidaan.io/wimereux</loc>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://digidaan.io/combie</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://digidaan.io/indoorgolfsimulator</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://digidaan.io/articles</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://digidaan.io/articles/building-combie-milestone-payments</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://digidaan.io/articles/deposit-invoice-or-escrow-renovation</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://digidaan.io/articles/building-indoorgolfsimulator-nl</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://digidaan.io/articles/radar-vs-camera-launch-monitor</loc>
+    <priority>0.6</priority>
+  </url>
 </urlset>

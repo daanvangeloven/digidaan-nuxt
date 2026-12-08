@@ -41,6 +41,16 @@
       "seoDescription": "Work history and technical skills of Daan van Geloven — Vue 3, Nuxt, TypeScript, Tailwind CSS, and more."
     },
     {
+      "id": "articles",
+      "title": "Articles",
+      "icon": "search_directory.png",
+      "content": "ArticlesContent",
+      "onDesktop": true,
+      "onStartMenu": true,
+      "seoTitle": "Articles – Daan van Geloven",
+      "seoDescription": "Articles by Daan van Geloven about the products he builds, including Combie and indoorgolfsimulator.nl."
+    },
+    {
       "id": "contact",
       "title": "Contact",
       "icon": "contact.png",
@@ -139,6 +149,26 @@
       "onStartMenu": false,
       "seoTitle": "nuxt-realtime – Project by Daan van Geloven",
       "seoDescription": "nuxt-realtime is an open-source Nuxt module by Daan van Geloven that adds real-time cross-client state synchronization on top of Socket.IO via a single useRealtimeState composable."
+    },
+    {
+      "id": "combie",
+      "title": "Combie",
+      "icon": "sendmail.png",
+      "content": "CombieContent",
+      "onDesktop": false,
+      "onStartMenu": false,
+      "seoTitle": "Combie – Project by Daan van Geloven",
+      "seoDescription": "Combie (formerly SharePay) lets Dutch tradespeople get paid per milestone: the client sets the money aside upfront and it is released after approval."
+    },
+    {
+      "id": "indoorgolfsimulator",
+      "title": "indoorgolfsimulator.nl",
+      "icon": "golf.png",
+      "content": "IndoorGolfContent",
+      "onDesktop": false,
+      "onStartMenu": false,
+      "seoTitle": "indoorgolfsimulator.nl – Project by Daan van Geloven",
+      "seoDescription": "indoorgolfsimulator.nl is a Dutch guide site by Daan van Geloven about home golf simulators: costs, space, launch monitors and software."
     }
   ]
 }
